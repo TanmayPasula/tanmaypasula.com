@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tanmay Pasula</title>
+<meta name="description" content="Tanmay Pasula is a high schooler in San Jose, California who likes to build things, mostly things that fly.">
+<meta property="og:title" content="Tanmay Pasula">
+<meta property="og:description" content="A high schooler who likes to build things, mostly things that fly.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tanmaypasula.com/about/">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Newsreader:opsz,wght@6..72,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<main class="home" id="home">
+  <!-- The line. js/site.js draws it to fit the page and extends it as you scroll. -->
+  <svg class="contrail" id="contrail" aria-hidden="true"><path d=""/><circle r="6"/></svg>
+
+  <header class="hero">
+    <div class="top">
+      <span>San Jose, California</span>
+      <nav aria-label="Sections">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="mailto:pasulatanmay@gmail.com">Email</a>
+      </nav>
+    </div>
+    <h1 class="home-name" id="homeName">Tanmay Pasula</h1>
+  </header>
+
+  <section class="stop">
+    <p class="say">hi, i'm a high schooler, and i like to build things. <span>mostly things that fly.</span></p>
+  </section>
+
+  <section class="stop work" id="work">
+    <h2>Work</h2>
+    <ul class="names">
+      <li><button type="button" data-show="p-contrails">Contrail research</button></li>
+      <li><button type="button" data-show="p-fishbac">Morphing wings</button></li>
+      <li><button type="button" data-show="p-interp">Interpolation research</button></li>
+      <li><button type="button" data-show="p-sims">Flight simulators</button></li>
+      <li><button type="button" data-show="p-hotas">Custom HOTAS</button></li>
+      <li><button type="button" data-show="p-academy">The Robotics Academy</button></li>
+      <li><button type="button" data-show="p-glasses">SonoraLens smart glasses</button></li>
+    </ul>
+    <!-- One panel per project. js/site.js shows them in turn until a name is chosen, and draws the diagrams. -->
+    <div class="panels" id="panels">
+      <article class="panel" id="p-contrails">
+        <svg class="dgm" data-diagram="contrails" viewBox="0 0 600 250" role="img" aria-label="Moving diagram: an aircraft flies through a patch of humid air and leaves an orange contrail, then climbs over the next patch and leaves none."></svg>
+        <h3>Contrail research</h3>
+        <p class="when">Independent research, since 2024</p>
+        <p>Contrails are the white trails aircraft leave behind, and they trap heat. I'm researching how machine learning could help flights make fewer of them.</p>
+        <p>So far that has meant learning how convolutional neural networks read atmospheric data, and studying how flight paths, weather and radiative forcing affect each other.</p>
+        <p>In the diagram, the grey patches are cold, humid air. Flying through one leaves a contrail that lingers. Climbing over the next one leaves nothing.</p>
+      </article>
+
+      <article class="panel on" id="p-fishbac">
+        <svg class="dgm" data-diagram="fishbac" viewBox="0 0 600 250" role="img" aria-label="Moving diagram of a FishBAC wing. The back half of the wing bends up and down on a spine with ribs."></svg>
+        <h3>Morphing wings</h3>
+        <p class="when">Synopsys IEEE Sponsored Award, 2025 to 2026</p>
+        <p>FishBAC, the Fish Bone Active Camber system, is a wing whose back half bends smoothly instead of using a hinged flap. I built AI models to find the FishBAC settings that perform best, with more sustainable flight as the goal.</p>
+        <p>In 2026 Mayor Matt Mahan and the San José City Council honored me for this research, after it won an award at the Synopsys Championship.</p>
+        <p>In the diagram, the orange line is the spine, the lines across it are the ribs that hold the skin in shape, and the dashed lines are the tendons a pulley pulls to bend it.</p>
+      </article>
+
+      <article class="panel" id="p-interp">
+        <svg class="dgm" data-diagram="interp" viewBox="0 0 600 250" role="img" aria-label="Moving diagram: an orange airfoil changes shape between a thin flat airfoil and a thick curved one as a slider moves."></svg>
+        <h3>Interpolation research</h3>
+        <p class="when">Independent research</p>
+        <p>An airfoil is the cross-section shape of a wing. I'm exploring interpolation between airfoils: blending one shape into another to look for an in-between shape that performs better than either.</p>
+        <p>In the diagram, the two grey outlines are the starting airfoils. The orange one is the blend, changing as the dot slides from one to the other.</p>
+      </article>
+
+      <article class="panel" id="p-sims">
+        <svg class="dgm" data-diagram="sims" viewBox="0 0 600 250" role="img" aria-label="Moving diagram of three cockpit instruments: an airspeed indicator, an attitude indicator and an altimeter."></svg>
+        <h3>Flight simulators</h3>
+        <p class="when">Since 2020</p>
+        <p>I build aviation simulations in Roblox with Lua: interactive cockpit systems that model aircraft controls and procedures, with physics-based mechanics that I test and refine.</p>
+        <p>I also train in Microsoft Flight Simulator, practising aircraft systems, navigation and air traffic control radio calls, and I took part in a summer program at the Hiller Aviation Museum.</p>
+        <p>The diagram shows three cockpit instruments during a gentle climbing turn: airspeed, attitude and altitude.</p>
+      </article>
+
+      <article class="panel" id="p-hotas">
+        <svg class="dgm" data-diagram="hotas" viewBox="0 0 600 250" role="img" aria-label="Moving diagram: a throttle and a control stick send signals through code to an aircraft, which banks as the stick moves."></svg>
+        <h3>Custom HOTAS</h3>
+        <p class="when">Summer 2025</p>
+        <p>HOTAS stands for hands-on throttle and stick, the controls a pilot keeps both hands on. I designed and prototyped my own, then wrote Python interfaces that map the physical controls into flight simulators.</p>
+        <p>In the diagram, leaning the stick banks the aircraft and the throttle sets engine power, with my code in between.</p>
+      </article>
+
+      <article class="panel" id="p-academy">
+        <svg class="dgm" data-diagram="academy" viewBox="0 0 600 250" role="img" aria-label="Moving diagram: a two-step program, forward then turn, repeated four times, drives a small robot around a square."></svg>
+        <h3>The Robotics Academy</h3>
+        <p class="when">Founder, since 2023</p>
+        <p>A student-founded STEM organization I co-lead. We teach coding, robotics and computational thinking to younger students. I design and run the workshops in programming and math.</p>
+        <p>The diagram shows a classic first program: repeat “forward, turn” four times and a robot drives a square.</p>
+        <p><a href="https://theroboticsacademy.com" target="_blank" rel="noopener">Visit TheRoboticsAcademy.com</a></p>
+      </article>
+
+      <article class="panel" id="p-glasses">
+        <svg class="dgm" data-diagram="glasses" viewBox="0 0 600 250" role="img" aria-label="Moving diagram: sound waves travel from a speaker to a pair of glasses, where a sensor lights up and a caption appears word by word."></svg>
+        <h3>SonoraLens</h3>
+        <p class="when">Synopsys IEEE Sponsored Award, 2024 to 2025</p>
+        <p>SonoraLens is a pair of smart glasses I created to help deaf members of my community, built from affordable hardware. They add live captions to conversations, and use a new spectrogram method to turn sound into something the wearer can see.</p>
+        <p>It won an IEEE award at the Synopsys Science Fair, as Smart Glasses for Enhanced Auditory Perception in Deaf Individuals.</p>
+        <p>The diagram shows the idea: the glasses pick up speech and caption it for the wearer, word by word.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="stop" id="experience">
+    <h2>Experience</h2>
+    <ul class="creds">
+      <li>
+        <h3>USACO Gold</h3>
+        <p class="when">2025</p>
+        <p>Reached the Gold division of the USA Computing Olympiad, a national programming contest.</p>
+      </li>
+      <li>
+        <h3>Area2Farms</h3>
+        <p class="when">Airflow and thermal optimization, since October 2026</p>
+        <p>Research at a vertical-farming startup. I work on the airflow systems, redesigning parts of the farm so the temperature stays even across the plants, and I'm learning OpenFOAM to simulate it.</p>
+      </li>
+      <li>
+        <h3>American Truck Parking</h3>
+        <p class="when">UC Berkeley, intern under Elliot Martin, since June 2026</p>
+        <p>I look after the codebase and the APIs that help truck drivers find open parking along the highway, keep its Linux server running, and work on forecasting parking demand with AI.</p>
+      </li>
+      <li>
+        <h3>Coursework</h3>
+        <p class="when">Outside school</p>
+        <p>Calculus 1 to 3: AP Calculus AB and BC by self-study, then Multivariable Calculus at West Valley College. Linear Algebra through Stanford ULO, and self-study in AP Biology, AP Chemistry and AP Computer Science A.</p>
+      </li>
+    </ul>
+    <div class="honors" id="awards">
+      <h3>Awards and recognition</h3>
+      <ul>
+        <li>City of San José recognition for my morphing-wing research, 2026</li>
+        <li>Synopsys IEEE Sponsored Award for the FishBAC project, 2026</li>
+        <li>Volleyball league champions with Prospect High School, 2026</li>
+        <li>Synopsys IEEE Sponsored Award for SonoraLens, 2025</li>
+        <li>Science Award, Moreland Middle School, 2025</li>
+        <li>California Junior Scholarship Federation honorary member, 2025</li>
+        <li>Archery medals at state tournaments, since 2022</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="stop right" id="hobbies">
+    <h2>Hobbies</h2>
+    <ul class="hobbies">
+      <li>
+        <h3>Photography</h3>
+        <ul class="trio">
+          <li><a href="portfolio.html"><img src="photos/portfolio/thumbs/2.jpg" width="900" height="600" loading="lazy" alt="A beach at golden hour, with people on the sand and a pier behind"></a></li>
+          <li><a href="portfolio.html"><img src="photos/portfolio/thumbs/12.jpg" width="900" height="600" loading="lazy" alt="Golden light breaking through dark clouds over the sea"></a></li>
+          <li><a href="portfolio.html"><img src="photos/portfolio/thumbs/15.jpg" width="900" height="600" loading="lazy" alt="A green headland and a sandy beach on a blue sea"></a></li>
+        </ul>
+        <a class="go" href="portfolio.html">See all the photos</a>
+      </li>
+      <li>
+        <h3>Archery</h3>
+        <p>Competitive barebow, ranked number 6 in California.</p>
+      </li>
+      <li>
+        <h3>Volleyball</h3>
+        <p>Junior Varsity, as a setter and middle.</p>
+      </li>
+      <li>
+        <p>Also board games with friends, basketball and hiking.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="stop">
+    <h2>Say hello</h2>
+    <p><a class="mail" id="endMark" href="mailto:pasulatanmay@gmail.com">pasulatanmay@gmail.com</a></p>
+    <p class="small"><a href="https://instagram.com/tp.capturess" target="_blank" rel="noopener">@tp.capturess on Instagram</a></p>
+  </section>
+</main>
+
+<noscript><style>.panel { grid-area: auto; opacity: 1; visibility: visible; }</style></noscript>
+
+<script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photos by Tanmay Pasula</title>
+<meta name="description" content="Photographs by Tanmay Pasula: landscapes, city streets, sports and portraits.">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Newsreader:opsz,wght@6..72,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body class="dark">
+<a class="skip" href="#photoGrid">Skip to the photos</a>
+
+<div class="page">
+
+  <div class="top">
+    <a class="top-name" href="index.html">Tanmay Pasula</a>
+    <nav aria-label="Pages">
+      <a href="index.html#work">Work</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#hobbies">Hobbies</a>
+      <a href="mailto:pasulatanmay@gmail.com">Email</a>
+    </nav>
+  </div>
+
+  <main>
+    <h1>Photos</h1>
+    <p class="roll-status" id="rollStatus" aria-live="polite">Loading the photos.</p>
+    <ul class="photo-grid" id="photoGrid"></ul>
+  </main>
+
+  <footer class="foot">
+    <a href="mailto:pasulatanmay@gmail.com">pasulatanmay@gmail.com</a>
+    <a href="https://instagram.com/tp.capturess" target="_blank" rel="noopener">@tp.capturess on Instagram</a>
+    <a href="index.html">Home</a>
+  </footer>
+
+</div>
+
+<dialog class="enlarger" id="enlarger" aria-label="Photo viewer">
+  <div class="enl-bar">
+    <span id="enlCount"></span>
+    <button type="button" id="enlClose">Close</button>
+  </div>
+  <div class="enl-stage">
+    <button type="button" class="enl-step" id="enlPrev" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+    <img id="enlImg" alt="">
+    <button type="button" class="enl-step" id="enlNext" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+  </div>
+</dialog>
+
+<script src="js/site.js"></script>
+</body>
+</html>
